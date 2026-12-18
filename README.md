@@ -70,10 +70,6 @@ En mi día a día integro la **IA en el ciclo de desarrollo**: uso GitHub Copilo
 
 Comparto mis proyectos, prácticas y ejercicios de desarrollo. Ahora mismo estoy estudiando **inteligencia artificial aplicada al desarrollo**: cómo usar GitHub Copilot y agentes de IA de forma productiva, y cómo revisar y validar con criterio el código que generan.
 
-- **Bases de datos:** [MySQL](https://github.com/ildeagr/MySQL) · [MongoDB](https://github.com/ildeagr/MongoDB)
-- **Spring Boot:** [Springboot](https://github.com/ildeagr/Springboot), proyecto básico con Spring Boot
-- **Algoritmos en Java:** [Sorting_methods_Java](https://github.com/ildeagr/Sorting_methods_Java) · [Algorithms_in_Java](https://github.com/ildeagr/Algorithms_in_Java)
-
 ### 🌐 Conéctate conmigo
 
 [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ildefonso-albares-garcia/)

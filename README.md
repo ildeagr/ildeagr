@@ -17,9 +17,11 @@ En mi día a día integro la **IA en el ciclo de desarrollo**: uso GitHub Copilo
 
 - **Lenguajes:**
 [![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)](#)
+[![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?logo=kotlin&logoColor=white)](#)
 
 - **Frameworks, arquitectura y APIs:**
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=fff)](#)
+[![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?logo=kotlin&logoColor=white)](#)
 [![Microservicios](https://img.shields.io/badge/Microservicios-2C3E50?style=flat)](#)
 [![Arquitectura Hexagonal](https://img.shields.io/badge/Arquitectura%20Hexagonal-8E44AD?style=flat)](#)
 [![API REST](https://img.shields.io/badge/API%20REST-009688?style=flat)](#)
@@ -56,13 +58,15 @@ En mi día a día integro la **IA en el ciclo de desarrollo**: uso GitHub Copilo
 
 ## 💡 Proyectos destacados
 
-| Repositorio | Descripción | Tecnologías |
+| Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | [`bankapp`](https://github.com/ildeagr/bankapp) | Gestión de microservicios bancarios. | Java, Spring Boot |
 | [`Backend-Catalog-Project`](https://github.com/ildeagr/Backend-Catalog-Project) | Microservicio para gestionar peticiones a bases de datos MySQL. | Java, Spring Boot, MySQL |
 | [`Documentacion-de-Microservicio`](https://github.com/ildeagr/Documentacion-de-Microservicio) | Guía y documentación de referencia sobre microservicios. | Documentación |
+| [**HarmonFlow**](https://harmonflow.web.app/) | App de gestión financiera del hogar, disponible en [Google Play](https://play.google.com/store/apps/details?id=com.harmonflow.app) y en la web. | Kotlin Multiplatform |
+| [**KaruGym**](https://karugym.web.app/) *(en desarrollo)* | Registro de entrenamientos de gimnasio y conexión entre entrenador y alumno, con envío de rutinas. | Kotlin Multiplatform |
 
-> **Nota:** varios repositorios públicos son proyectos de formación y práctica que desarrollé antes de trabajar en el sector bancario.
+> **Nota:** varios repositorios públicos son proyectos de formación y práctica que desarrollé antes de trabajar en el sector bancario. Las apps HarmonFlow y KaruGym son proyectos propios: idea, diseño y producto míos; implementación con apoyo de IA.
 
 ### 🧠 Siempre aprendiendo y compartiendo
 

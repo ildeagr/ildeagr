@@ -2,48 +2,51 @@
 
 ## 👋 Sobre mí
 
-Soy desarrollador especializado en **Java y desarrollo backend**, con experiencia creando servicios y soluciones basadas en **microservicios**. Me enfoco en diseñar sistemas robustos, mantenibles y escalables, y disfruto transformando necesidades en soluciones prácticas.
+Soy desarrollador backend especializado en **Java y Spring Boot**. Trabajo en entornos bancarios diseñando y evolucionando **microservicios** con **Arquitectura Hexagonal**, y participo en migraciones a **Cloud**, cuidando la mantenibilidad, la calidad y la claridad del código.
 
-Actualmente también estoy **implementando y aprendiendo sobre inteligencia artificial**, explorando cómo integrar sus capacidades en aplicaciones y servicios backend. Me motiva seguir evolucionando, aprender nuevas tecnologías y construir proyectos que combinen buenas prácticas de desarrollo con soluciones innovadoras.
+En mi día a día integro la **IA en el ciclo de desarrollo**: uso GitHub Copilot y agentes de IA como apoyo, pero reviso de forma crítica cada propuesta y la respaldo con pruebas. Sigo aprendiendo sobre cómo aplicarla de forma práctica en el backend.
 
 ### 🚀 ¿Qué hago actualmente?
 
-- 👨🏻‍💻 **Desarrollo backend con Java**: trabajo en la creación y evolución de servicios y aplicaciones.
-- 🧩 **Arquitecturas de microservicios**: diseño e implemento soluciones modulares, robustas y escalables.
-- 🤖 **Inteligencia artificial**: experimento con su implementación e integración en proyectos mientras sigo aprendiendo sobre el área.
+- 👨🏻‍💻 **Desarrollo backend con Java y Spring Boot**: creación y evolución de APIs REST y servicios de negocio.
+- 🧩 **Microservicios y Arquitectura Hexagonal**: separación entre dominio, puertos y adaptadores para sistemas mantenibles y testeables.
+- ☁️ **Migraciones a Cloud**: adaptación de servicios a entornos cloud, contenedores y pipelines de CI/CD.
+- 🤖 **IA en el ciclo de desarrollo**: GitHub Copilot y agentes de IA para agilizar tareas, con revisión crítica del código y pruebas (JUnit, Postman, Bruno).
 
 ### 🛠️ Tecnologías y herramientas
 
 - **Lenguajes:**
 [![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)](#)
-[![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?logo=kotlin&logoColor=white)](#)
-[![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)](#)
-[![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#)
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
-[![JSON](https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff)](#)
-[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
-[![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=fff)](#)
 
-- **Entornos y frameworks:**
+- **Frameworks, arquitectura y APIs:**
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=fff)](#)
+[![Microservicios](https://img.shields.io/badge/Microservicios-2C3E50?style=flat)](#)
+[![Arquitectura Hexagonal](https://img.shields.io/badge/Arquitectura%20Hexagonal-8E44AD?style=flat)](#)
+[![API REST](https://img.shields.io/badge/API%20REST-009688?style=flat)](#)
+[![API Contract](https://img.shields.io/badge/API%20Contract-00897B?style=flat)](#)
+
+- **Entornos de desarrollo:**
 [![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white)](#)
 [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?logo=intellijidea&logoColor=white)](#)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=fff)](#)
-[![Android](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=android&logoColor=white)](#)
-[![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)](#)
-[![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat&logo=pycharm&logoColor=white)](#)
 
-- **Bases de datos:**
+- **Bases de datos SQL:**
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)](#)
-[![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white)](#)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?logo=postgresql&logoColor=white)](#)
 [![Oracle](https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=fff)](#)
+
+- **Bases de datos NoSQL:**
 [![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)](#)
 
-- **Control de versiones:**
+- **Control de versiones y CI/CD:**
 [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white)](#)
+[![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white)](#)
 
-- **Testing y contenedores:**
+- **Inteligencia artificial:**
+[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white)](#)
+
+- **Testing, contenedores y orquestación:**
 [![JUnit](https://img.shields.io/badge/JUnit-25A162?logo=junit5&logoColor=white)](#)
 [![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)](#)
 [![Bruno](https://img.shields.io/badge/Bruno-F4AA41?logo=bruno&logoColor=white)](#)
@@ -53,50 +56,23 @@ Actualmente también estoy **implementando y aprendiendo sobre inteligencia arti
 
 ## 💡 Proyectos destacados
 
-<table style="width:100%">
-<tr>
-  <td>
-    <a href="https://github.com/ildeagr/Proyecto-Catalogo-Fronted">
-    <img src="https://github.com/user-attachments/assets/d695cd64-3132-4abe-98a2-c02f921df132" style="width:100%;"/></a>
-  </td>
-  <td>
-    <a href="https://github.com/ildeagr/Proyecto-Catalogo-Backend">
-    <img src="https://github.com/user-attachments/assets/89db3e70-819c-4d51-bac8-dc4fe4d42275" style="width:100%;"/></a>
-  </td>
-</tr>
+| Repositorio | Descripción | Tecnologías |
+|---|---|---|
+| [`bankapp`](https://github.com/ildeagr/bankapp) | Gestión de microservicios bancarios. | Java, Spring Boot |
+| [`Backend-Catalog-Project`](https://github.com/ildeagr/Backend-Catalog-Project) | Microservicio para gestionar peticiones a bases de datos MySQL. | Java, Spring Boot, MySQL |
+| [`Documentacion-de-Microservicio`](https://github.com/ildeagr/Documentacion-de-Microservicio) | Guía y documentación de referencia sobre microservicios. | Documentación |
 
-<tr>
-  <td>
-    <a href="https://github.com/ildeagr/hookedgames">
-    <img src="https://github.com/user-attachments/assets/e7db9113-f644-4197-86a7-ee834e1b8ff6" style="width:100%;"/></a>
-  </td>
-  <td>
-    <a href="https://github.com/ildeagr/bankapp">
-    <img src="https://github.com/user-attachments/assets/feaf08c9-6113-47c5-8e78-5c8e021a831b" style="width:100%;"/></a>
-  </td>
-</tr>
-
-<tr>
-  <td>
-    <a href="https://github.com/ildeagr/Web_Store">
-    <img src="https://github.com/user-attachments/assets/bebdc902-7e36-4dbf-9f60-e8e535ab5bc7" style="width:100%;"/></a>
-  </td>
-</tr>
-</table>
+> **Nota:** varios repositorios públicos son proyectos de formación y práctica que desarrollé antes de trabajar en el sector bancario.
 
 ### 🧠 Siempre aprendiendo y compartiendo
 
-- **Repositorio personal**: comparto mis proyectos, prácticas y ejercicios de desarrollo.
-- **Para aprender bases de datos:**
-  - https://github.com/ildeagr/MySQL
-  - https://github.com/ildeagr/MongoDB
+Comparto mis proyectos, prácticas y ejercicios de desarrollo. Ahora mismo estoy estudiando **inteligencia artificial aplicada al desarrollo**: cómo usar GitHub Copilot y agentes de IA de forma productiva, y cómo revisar y validar con criterio el código que generan.
 
-- **Repositorios de aprendizaje:**
-  - Documentación útil para microservicios: https://github.com/ildeagr/Documentacion-de-Microservicio
-  - Proyecto con Spring Boot básico: https://github.com/ildeagr/Springboot
-  - Métodos en Java para resolver algoritmos:
-    - https://github.com/ildeagr/Sorting_methods_Java
-    - https://github.com/ildeagr/Algorithms_in_Java
+Estos repositorios son recursos y ejercicios de base técnica:
+
+- **Bases de datos:** [MySQL](https://github.com/ildeagr/MySQL) · [MongoDB](https://github.com/ildeagr/MongoDB)
+- **Spring Boot:** [Springboot](https://github.com/ildeagr/Springboot), proyecto básico con Spring Boot
+- **Algoritmos en Java:** [Sorting_methods_Java](https://github.com/ildeagr/Sorting_methods_Java) · [Algorithms_in_Java](https://github.com/ildeagr/Algorithms_in_Java)
 
 ### 🌐 Conéctate conmigo
 

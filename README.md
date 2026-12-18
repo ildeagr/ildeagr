@@ -66,8 +66,6 @@ En mi día a día integro la **IA en el ciclo de desarrollo**: uso GitHub Copilo
 | [**HarmonFlow**](https://harmonflow.web.app/) | App de gestión financiera del hogar, disponible en [Google Play](https://play.google.com/store/apps/details?id=com.harmonflow.app) y en la web. | Kotlin Multiplatform |
 | [**KaruGym**](https://karugym.web.app/) *(en desarrollo)* | Registro de entrenamientos de gimnasio y conexión entre entrenador y alumno, con envío de rutinas. | Kotlin Multiplatform |
 
-> **Nota:** varios repositorios públicos son proyectos de formación y práctica que desarrollé antes de trabajar en el sector bancario. Las apps HarmonFlow y KaruGym son proyectos propios: idea, diseño y producto míos; implementación con apoyo de IA.
-
 ### 🧠 Siempre aprendiendo y compartiendo
 
 Comparto mis proyectos, prácticas y ejercicios de desarrollo. Ahora mismo estoy estudiando **inteligencia artificial aplicada al desarrollo**: cómo usar GitHub Copilot y agentes de IA de forma productiva, y cómo revisar y validar con criterio el código que generan.

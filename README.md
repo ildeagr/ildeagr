@@ -60,7 +60,7 @@ En mi día a día integro la **IA en el ciclo de desarrollo**: uso GitHub Copilo
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [`bankapp`](https://github.com/ildeagr/bankapp) | Gestión de microservicios bancarios. | Java, Spring Boot |
+| [`bankapp`](https://github.com/ildeagr/bankapp) | Prueba técnica de microservicios bancarios. | Java, Spring Boot |
 | [`Backend-Catalog-Project`](https://github.com/ildeagr/Backend-Catalog-Project) | Microservicio para gestionar peticiones a bases de datos MySQL. | Java, Spring Boot, MySQL |
 | [`Documentacion-de-Microservicio`](https://github.com/ildeagr/Documentacion-de-Microservicio) | Guía y documentación de referencia sobre microservicios. | Documentación |
 | [**HarmonFlow**](https://harmonflow.web.app/) | App de gestión financiera del hogar, disponible en [Google Play](https://play.google.com/store/apps/details?id=com.harmonflow.app) y en la web. | Kotlin Multiplatform |

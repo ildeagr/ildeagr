@@ -47,6 +47,9 @@ En mi día a día integro la **IA en el ciclo de desarrollo**: uso GitHub Copilo
 
 - **Inteligencia artificial:**
 [![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white)](#)
+[![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)](#)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=white)](#)
+[![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)](#)
 
 - **Testing, contenedores y orquestación:**
 [![JUnit](https://img.shields.io/badge/JUnit-25A162?logo=junit5&logoColor=white)](#)
